@@ -1,0 +1,4 @@
+timestamp,actor,action,details
+2026-03-29 18:11,shein,INCIDENT_CREATED,#4 Brute Force
+2026-03-29 18:08,shein,LOGIN,User logged in
+2026-03-29 18:07,self-service,USER_CREATED,Created user shein (ANALYST)
